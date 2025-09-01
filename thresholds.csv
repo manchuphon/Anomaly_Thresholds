@@ -1,0 +1,2 @@
+﻿project_no.,category_shift_score_th,dominance_margin_min,min_total_actual_for_dom,cpp_zscore_min,cpp_dev_pct_thr,pg_submit_min,burn_rate_th,burn_gap_quantile,tte_gap_pct_th,burn_rate_delta_th,version
+GLOBAL,0.7966,0.15,100000.0,0.98,0.04,80000.0,0.95,0.98,-0.3,0.09,GLOBAL-PLT1
